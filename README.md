@@ -73,7 +73,7 @@ My work focuses on developing intelligent systems that address real-world challe
 
 **Publisher:** IEEE Xplore
 
-Developed an EfficientNet-based MRI segmentation model using BraTS-Africa 2023 for AI assisted healthcare in resource-constrained settings. IEEE ICT4DA 2026 — Accepted.
+Developed an EfficientNet-based MRI segmentation model using BraTS-Africa 2023 for AI assisted healthcare in resource-constrained settings. IEEE ICT4DA 2026 — Accepted and presented.
 
 🔗  https://ict4daconf.org/
 
