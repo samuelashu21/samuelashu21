@@ -84,7 +84,7 @@ Developed an EfficientNet-based MRI segmentation model using BraTS-Africa 2023 f
 **Publisher:** IEEE Xplore
 
  An AI-powered Python framework for automated, scalable, and reproducible multi-domain 
-scientific research. IEEE ICT4DA 2026 — Accepted. 
+scientific research. IEEE ICT4DA 2026 — Accepted and presented. 
 🔗  https://ict4daconf.org/
 
 ---
@@ -93,7 +93,7 @@ scientific research. IEEE ICT4DA 2026 — Accepted.
 
 **Publisher:** IEEE Xplore
  An explainable deep learning framework for automated, highly accurate detection of bacterial 
-brain abscesses on CT scans. IEEE ICT4DA 2026 — Accepted.  
+brain abscesses on CT scans. IEEE ICT4DA 2026 — Accepted and presented.  
 🔗  https://ict4daconf.org/
 
 ---
@@ -102,7 +102,7 @@ brain abscesses on CT scans. IEEE ICT4DA 2026 — Accepted.
 
 **Publisher:** IEEE Xplore
 An explainable hybrid CNN-Vision Transformer framework for automated peptic ulcer detection 
-and severity grading from endoscopic images. IEEE ICT4DA 2026 — Accepted. 
+and severity grading from endoscopic images. IEEE ICT4DA 2026 — Accepted and presented. 
 🔗  https://ict4daconf.org/
 
 ---
